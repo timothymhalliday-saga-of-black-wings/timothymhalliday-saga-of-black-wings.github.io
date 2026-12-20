@@ -140,6 +140,24 @@
     @media (max-width: 360px) {
       .saga-library__grid { grid-template-columns: 1fr; }
     }
+    .eldwyn-field-note { scroll-margin-top: 6rem; }
+    .eldwyn-field-note .field-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+      align-items: center;
+      gap: clamp(1.25rem, 4vw, 2.75rem);
+    }
+    .eldwyn-field-note figure { margin: 0; min-width: 0; }
+    .eldwyn-field-note figure a { display: block; }
+    .eldwyn-field-note figure img {
+      display: block; width: 100%; height: auto;
+      border: 1px solid #9d8155; border-radius: .45rem;
+    }
+    .eldwyn-field-note figcaption { margin-top: .6rem; line-height: 1.5; }
+    .eldwyn-field-note a:focus-visible { outline: 2px solid #fff0d2; outline-offset: 4px; }
+    @media (max-width: 48rem) {
+      .eldwyn-field-note .field-grid { grid-template-columns: minmax(0, 1fr); }
+    }
   </style>
 
   <script type="application/ld+json">
@@ -210,7 +228,8 @@
         </p>
         <blockquote>“Every road remembers. Every oath has a price.”</blockquote>
         <div class="hero-buttons">
-          <a href="#saga-books" class="button primary">See the Reading Order</a>
+          <a href="#eldwyns-sketchbook" class="button primary">Open Eldwyn’s Sketchbook</a>
+          <a href="#saga-books" class="button secondary">See the Reading Order</a>
           <a href="maps.html" class="button secondary">Enter the Map-Room</a>
         </div>
       </div>
@@ -223,6 +242,27 @@
         </a>
         <figcaption>Book I · The first road beneath black wings.</figcaption>
       </figure>
+    </section>
+
+    <section class="panel eldwyn-field-note" id="eldwyns-sketchbook" aria-labelledby="eldwyn-field-title">
+      <div class="field-grid">
+        <div>
+          <p class="eyebrow">Book I · A first look at Vardrum</p>
+          <h2 id="eldwyn-field-title">Eldwyn’s Sketchbook: The Broken Coast</h2>
+          <p>Look closely and the Crown Road is no more than a thin pencil line. It runs behind the broken cliffs towards the Reed Chapel. Eldwyn has marked the terrain, but the sketch leaves a reader to wonder what a road can and cannot promise.</p>
+          <p>Book I begins in the ash left by a fire. Eldwyn puts a bowl beside Lark and lets her decide whether to take it. That same question runs through the public ode of Crow Hearth: what makes a place a refuge instead of a cage?</p>
+          <div class="hero-buttons">
+            <a class="button primary" href="odes.html#scroll-1">Read the Crow Hearth ode</a>
+            <a class="button secondary" href="maps.html">Explore the Vardrum maps</a>
+          </div>
+        </div>
+        <figure>
+          <a href="eldwyn-broken-coast-book-one.webp" aria-label="Open Eldwyn’s Broken Coast sketch at full size">
+            <img src="eldwyn-broken-coast-book-one.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Eldwyn’s pencil sketch on worn paper. Cliffs line the Broken Coast to the west. The Crown Road bends inland towards the Reed Chapel, marked at the upper right." />
+          </a>
+          <figcaption>Eldwyn’s Sketchbook, Book I plate. Broken Coast, Crown Road and Reed Chapel. Artwork from the Vardrum archive of Timothy M Halliday.</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="panel saga-library" id="saga-books" aria-labelledby="saga-library-title">
