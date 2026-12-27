@@ -687,6 +687,24 @@
       border-radius: 0 12px 12px 0;
     }
 
+  
+    /* Interactive atlas: retain the original drawn plate and reveal reader waypoints. */
+    .atlas-desk { position: relative; isolation: isolate; }
+    .public-atlas-figure { border: 2px solid rgba(211,179,113,.72); box-shadow: 0 0 0 5px rgba(109,86,47,.18), 0 24px 70px rgba(0,0,0,.55); }
+    .atlas-desk::after { content: ''; position:absolute; inset:0; border:1px solid rgba(255,226,165,.56); border-radius:14px; pointer-events:none; }
+    .atlas-desk .atlas-pin { position:absolute; z-index:2; left:var(--x); top:var(--y); transform:translate(-50%,-50%); width:44px; height:44px; display:grid; place-items:center; overflow:visible; border-radius:50%; color:#f9e9c0; background:radial-gradient(circle at 32% 23%,var(--seal),#211b18 78%); border:2px solid #e3c98a; box-shadow:0 0 0 3px rgba(32,23,15,.62),0 3px 12px #19110b; text-decoration:none; font-size:1.3rem; transition:transform .2s ease,box-shadow .2s ease; }
+    .atlas-pin:hover,.atlas-pin:focus-visible { transform:translate(-50%,-50%) scale(1.12); outline:2px solid #fff4c9; outline-offset:3px; box-shadow:0 0 18px 7px rgba(229,190,107,.55); }
+    .atlas-pin .pin-name { position:absolute; left:50%; top:calc(100% + 8px); transform:translateX(-50%); padding:.35rem .6rem; color:#f9e9c0; background:#1b1712; border:1px solid #bca16d; border-radius:5px; white-space:nowrap; font:700 .8rem Georgia,serif; opacity:0; pointer-events:none; }
+    .atlas-pin:hover .pin-name,.atlas-pin:focus-visible .pin-name { opacity:1; }
+    .atlas-callout { margin:1.2rem 0 0; text-align:center; padding:.9rem .6rem; color:#f0deb6; font-style:italic; background:linear-gradient(90deg,rgba(82,34,42,.22),rgba(181,140,73,.09),rgba(40,77,110,.22)); border-block:1px solid rgba(221,182,95,.32); }
+    .atlas-index { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.7rem; margin:1rem .2rem .25rem; }
+    .public-atlas-figure .atlas-index a { display:flex; flex-direction:column; justify-content:center; min-height:66px; text-align:center; padding:.55rem .5rem; border:1px solid rgba(221,182,95,.48); border-radius:7px; color:#f2e1b8; text-decoration:none; background:radial-gradient(ellipse at 50% 0,rgba(196,162,89,.16),transparent 75%), #151312; font-weight:bold; font-family:Georgia,serif; }
+    .atlas-index a small { color:#d2c3a3; font:italic .78rem Georgia,serif; margin-top:.2rem; }
+    .public-atlas-figure .atlas-index a:hover,.public-atlas-figure .atlas-index a:focus-visible { border-color:#f3d58c; background:#30251a; outline:2px solid #e3c98a; outline-offset:2px; }
+    .region-card:target { outline:2px solid #e3c98a; outline-offset:4px; box-shadow:0 0 26px rgba(221,182,95,.2); }
+    @media(max-width:640px) { .atlas-desk .atlas-pin { display:none; } .atlas-index { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(prefers-reduced-motion:reduce) { .atlas-pin { transition:none!important; } }
+
   </style>
 
   <script type="application/ld+json">
@@ -877,7 +895,9 @@
         remain behind the manuscript seal.
       </p>
 
+      <p class="atlas-callout">✦ Choose your road. Open a witness seal on the map, or select any of the six lands below. ✦</p>
       <figure class="public-atlas-figure">
+        <div class="atlas-desk">
         <a
           href="vardrum-public-atlas.jpg"
           target="_blank"
@@ -892,9 +912,22 @@
             loading="lazy"
           />
         </a>
+        <a class="atlas-pin" href="#green-deer-wood" style="--x:38%;--y:24%;--seal:#486347" aria-label="Explore Green Deer-Wood"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Green Deer-Wood</span></a>
+        <a class="atlas-pin" href="#salt-marsh" style="--x:60%;--y:33%;--seal:#426a7b" aria-label="Explore the Salt-Marsh"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Salt-Marsh</span></a>
+        <a class="atlas-pin" href="#witness-isle" style="--x:54%;--y:44%;--seal:#946b37" aria-label="Explore Witness Isle"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Witness Isle</span></a>
+        <a class="atlas-pin" href="#underroot" style="--x:56%;--y:62%;--seal:#684653" aria-label="Explore the Underroot"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Underroot</span></a>
+        </div>
         <figcaption>
           The Great Atlas of Black Wings · Plate I · Early archive edition
         </figcaption>
+        <nav class="atlas-index" aria-label="Choose one of the six known lands">
+          <a href="#witness-isle">Witness Isle<small>Chosen belonging</small></a>
+          <a href="#salt-marsh">The Salt-Marsh<small>The moving tide</small></a>
+          <a href="#crown-lands">The Crown Lands<small>Paper and iron</small></a>
+          <a href="#underroot">The Underroot<small>The road below</small></a>
+          <a href="#skeld-fell">Skeld-Fell<small>The northern heights</small></a>
+          <a href="#green-deer-wood">Green Deer-Wood<small>The listening forest</small></a>
+        </nav>
       </figure>
 
       <p class="atlas-notice"><strong>Archive note:</strong> This earlier atlas plate preserves the original artwork. Its fifteen-book inscription predates the planned twenty-volume saga, and its wing-pair labels are reversed: Scarlet is the crow and Blue is the raven. Current canon takes precedence.</p>
@@ -903,7 +936,7 @@
         <a class="button primary" href="vardrum-public-atlas.jpg" target="_blank" rel="noopener">Open Full-Size Atlas</a>
         <a class="button secondary" href="#region-atlas">Explore the Six Regions</a>
       </div>
-      <p class="atlas-notice">Tap the map or open it at full size to zoom in on the parchment details. Use the region guide below for readable descriptions of the known lands.</p>
+      <p class="atlas-notice">Tap the map’s artwork to zoom in, or select a gold-edged seal to read about its location. The six region links work on every screen.</p>
 
       <p>For a closer look at the Crown Road and Reed Chapel, <a class="text-link" href="books.html#eldwyns-sketchbook">open Eldwyn’s pencil sketch of the Broken Coast</a>.</p>
 
