@@ -171,6 +171,19 @@
     }
   }
   </script>
+<style>
+.beasts-portrait {margin:2rem 0;padding:clamp(.6rem,2vw,1rem);background:rgba(5,6,8,.55);border:1px solid rgba(221,182,95,.37);border-radius:18px}
+.beasts-portrait img {display:block;width:100%;height:auto;border-radius:12px}
+.beasts-portrait figcaption {margin:1rem 0;color:var(--parchment-soft,#e8dcc3);line-height:1.6}
+.beasts-portrait .hero-buttons {margin:1rem 0}
+.beast-key {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:.4rem .9rem;list-style:none;padding:0;margin:1rem 0;color:var(--parchment-soft,#e8dcc3)}
+.beast-key li {padding:.5rem;border-bottom:1px solid rgba(221,182,95,.17)}
+.beast-key strong {color:var(--gold-bright,#ffe2a4)}
+.beast-jack {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:1.3rem;align-items:center;margin:1.5rem 0}
+.beast-jack img {width:100%;height:auto;display:block;border-radius:12px}
+.beast-jack a:focus-visible,.beasts-portrait a:focus-visible {outline:3px solid var(--gold-bright,#ffdf99);outline-offset:4px}
+@media(max-width:700px){.beast-jack{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
@@ -397,7 +410,7 @@
     <section class="panel">
       <p class="eyebrow">Those Who See</p>
       <h2>The Animal Witnesses</h2>
-      <p>The animals of Black Wings warn, judge, remember, protect and interrupt. Often they understand the truth long before the people do.</p>
+      <p>The animals of Black Wings warn, judge, remember, protect and interrupt. Often they understand the truth long before the people do.</p><figure class="beasts-portrait"><a href="characters.html#animal-witnesses" aria-label="Meet the Beasts of Vardrum in the character gallery"><img src="beasts-of-vardrum.webp" width="1536" height="1024" loading="lazy" alt="The ten animal witnesses of the Braid, with Jack the blue-white Moor-Wolf above the hounds and Mylo the cat, Scarlet and Blue perched, and Dusk in flight."/></a><figcaption><strong>The Beasts of Vardrum</strong> · Meet Jack, Benson, Hugo, Bella, Mad, Shane, Mylo, Scarlet, Blue and Dusk. <a href="characters.html#animal-witnesses">Explore their named portraits and character guide.</a></figcaption></figure>
 
       <div class="book-grid">
         <article class="character-card animal-card">
