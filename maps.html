@@ -10,7 +10,7 @@
     name="description"
     content="Open the spoiler-safe Map-Room of The Saga of Black Wings, with an illustrated public map of Vardrum, region routes, the saga road and animal witness paths."
   />
-  <meta name="author" content="Timothy M. Halliday" />
+  <meta name="author" content="Timothy M Halliday" />
   <meta name="theme-color" content="#050608" />
 
   <meta property="og:title" content="Maps | The Saga of Black Wings" />
@@ -370,6 +370,31 @@
         linear-gradient(145deg, rgba(22, 32, 32, 0.97), rgba(10, 13, 14, 0.99));
     }
 
+    .salt-marsh-sketch {
+      max-width: 15rem;
+      margin: 1rem 0 0.75rem;
+    }
+
+    .salt-marsh-sketch img {
+      width: 100%;
+      border: 1px solid rgba(221, 182, 95, 0.42);
+    }
+
+    .salt-marsh-sketch figcaption {
+      margin-top: 0.45rem;
+      color: var(--parchment-soft);
+      font-size: 0.85rem;
+    }
+
+    .salt-marsh-trail-link {
+      align-self: flex-start;
+    }
+
+    .salt-marsh-trail-link:focus-visible {
+      outline: 2px solid #fff4c9;
+      outline-offset: 3px;
+    }
+
     .region-card.crown {
       border-color: rgba(159, 40, 55, 0.48);
     }
@@ -716,7 +741,7 @@
     "description": "The spoiler-safe Map-Room of Vardrum and The Saga of Black Wings.",
     "author": {
       "@type": "Person",
-      "name": "Timothy M. Halliday"
+      "name": "Timothy M Halliday"
     }
   }
   </script>
@@ -968,13 +993,18 @@
           <p class="map-note">The centre of chosen belonging</p>
         </article>
 
-        <article class="book-card region-card marsh" id="salt-marsh" style="scroll-margin-top: 6rem;">
+        <article class="book-card region-card marsh" id="salt-marsh" aria-labelledby="salt-marsh-title" tabindex="-1" style="scroll-margin-top: 6rem;">
           <p class="book-number">South-Western Reaches</p>
-          <h3>The Salt-Marsh</h3>
+          <h3 id="salt-marsh-title">The Salt-Marsh</h3>
           <p>
             Reed paths, black water, tidal roads, harvest song and routes that
             reveal themselves only when weather and water permit.
           </p>
+          <figure class="salt-marsh-sketch">
+            <img src="eldwyn-broken-coast-book-one.webp" width="1440" height="960" loading="lazy" decoding="async" alt="Pencil sketch of the Broken Coast, with the Crown Road bending inland towards the Reed Chapel" />
+            <figcaption>Eldwyn’s sketch of the Broken Coast</figcaption>
+          </figure>
+          <a class="button primary salt-marsh-trail-link" href="gate-at-dusk.html#sketch">Follow the Book I Trail</a>
           <p class="map-note">The road moves with the tide</p>
         </article>
 
