@@ -27,6 +27,13 @@ body{background:radial-gradient(ellipse at 15% 0,#302b23,transparent 38rem),#111
 .cover figcaption{color:#393226;font-style:normal}
 .card{background:#1b201c}
 @media(max-width:760px){.hero{grid-template-columns:1fr;gap:1.45rem}.hero>div{grid-column:1;grid-row:2}.cover{grid-column:1;grid-row:1;width:min(100%,330px)}.hero h1{font-size:clamp(2.4rem,10vw,4rem)}}
+
+/* Author-approved portrait complements the cover without competing with it. */
+.aside{grid-template-columns:minmax(0,.48fr) minmax(0,1fr) minmax(0,.66fr);align-items:center}
+.launch-portrait{margin:0;width:min(100%,208px);justify-self:center;padding:7px;border:1px solid #96856b;background:#d8cbb1;border-radius:3px;box-shadow:0 10px 25px #0005}
+.launch-portrait img{display:block;width:100%;height:auto;border-radius:1px}
+.launch-portrait figcaption{color:#393226;text-align:center;font-size:.78rem;line-height:1.25;margin:.45rem .1rem .15rem}
+@media(max-width:760px){.aside{grid-template-columns:1fr}.launch-portrait{width:min(100%,200px)}}
 </style>
 </head>
 <body>
@@ -65,7 +72,7 @@ body{background:radial-gradient(ellipse at 15% 0,#302b23,transparent 38rem),#111
 <article class="card"><img src="F8098CC8-B454-449C-B6F1-3623429B74A1.png" alt="The Braid crest with its black raven." width="1254" height="1254" loading="lazy"><div class="card-body"><span class="small">03 · The world</span><h3>The Map-Room</h3><p>Trace the lands of Vardrum and choose the places you want to explore before setting out.</p><a class="button" href="maps.html">Explore the Atlas</a></div></article>
 </div>
 </section>
-<section class="aside"><div><p class="small">The person behind the road</p><h2>Meet the creator of Vardrum</h2><p>Timothy M Halliday brings together epic fantasy, folklore, pencil-and-ink artwork, odes and the ties of chosen family. The first road is the beginning of a planned twenty-volume saga.</p></div><div class="buttons"><a class="button" href="author.html">Meet the author</a><a class="button" href="books.html#book-one-road">See Book I and the reading order</a><a class="button" href="https://saga-of-black-wings.floot.app/">Open the official Saga app</a></div></section>
+<section class="aside"><figure class="launch-portrait"><img src="timothy-halliday-author-hat.jpg" alt="Black-and-white portrait of Timothy M. Halliday wearing a hat" width="1024" height="1536" loading="lazy"><figcaption>Timothy M Halliday (FATAS)</figcaption></figure><div><p class="small">The person behind the road</p><h2>Meet the creator of Vardrum</h2><p>Timothy M Halliday brings together epic fantasy, folklore, pencil-and-ink artwork, odes and the ties of chosen family. The first road is the beginning of a planned twenty-volume saga.</p></div><div class="buttons"><a class="button" href="author.html">Meet the author</a><a class="button" href="books.html#book-one-road">See Book I and the reading order</a><a class="button" href="https://saga-of-black-wings.floot.app/">Open the official Saga app</a></div></section>
 </main>
 <footer class="footer"><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="books.html">Books</a><a href="world.html">Vardrum</a><a href="archive.html">Archive</a></nav><p>© 2026 Timothy M Halliday (FATAS) · Creator of Vardrum and the Saga of Black Wings</p><p>“No crown shall count us smaller.”</p></footer>
 </div>
