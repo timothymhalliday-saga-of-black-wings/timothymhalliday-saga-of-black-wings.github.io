@@ -730,7 +730,8 @@
     @media(max-width:640px) { .atlas-desk .atlas-pin { display:none; } .atlas-index { grid-template-columns:repeat(2,minmax(0,1fr)); } }
     @media(prefers-reduced-motion:reduce) { .atlas-pin { transition:none!important; } }
 
-  </style>
+  .atlas-visual{display:block;width:100%;height:auto;border-radius:12px}
+</style>
 
   <script type="application/ld+json">
   {
@@ -924,18 +925,12 @@
       <figure class="public-atlas-figure">
         <div class="atlas-desk">
         <a
-          href="vardrum-public-atlas.jpg"
+          href="atlas-full.html"
           target="_blank"
           rel="noopener"
           aria-label="Open the public atlas of Vardrum at full size"
         >
-          <img
-            src="vardrum-public-atlas.jpg"
-            alt="Parchment atlas map of Vardrum showing the broad known regions, roads, seas, mountains, marshes and Green Deer-Wood"
-            width="1536"
-            height="1024"
-            loading="lazy"
-          />
+          <svg class="atlas-visual" xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-label="The Great Atlas of Black Wings, with the current named ten-animal witness plate. The original map geography is unchanged."><title>The Great Atlas of Black Wings, current witness reference</title><image href="vardrum-public-atlas.jpg" x="0" y="0" width="1536" height="1024"/><rect x="1250" y="560" width="242" height="202" rx="4" fill="#e1c49a" stroke="#735139" stroke-width="2"/><text x="1371" y="578" font-family="Georgia,serif" font-size="14" fill="#282019" text-anchor="middle">WITNESSED BY THE BRAID</text><image href="beasts-of-vardrum-named.webp" x="1257" y="583" width="228" height="152" preserveAspectRatio="xMidYMid meet"/><text x="1371" y="752" font-family="Georgia,serif" fill="#282019" font-size="11" text-anchor="middle">CURRENT WITNESS REFERENCE</text><rect x="393" y="978" width="755" height="34" fill="#1d1915"/><text x="770" y="1000" fill="#d5b27b" text-anchor="middle" font-size="20" letter-spacing="6" font-family="Georgia,serif">ONE HOUSE. TWENTY BOOKS. ENDLESS WITNESS.</text></svg>
         </a>
         <a class="atlas-pin" href="#green-deer-wood" style="--x:38%;--y:24%;--seal:#486347" aria-label="Explore Green Deer-Wood"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Green Deer-Wood</span></a>
         <a class="atlas-pin" href="#salt-marsh" style="--x:60%;--y:33%;--seal:#426a7b" aria-label="Explore the Salt-Marsh"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Salt-Marsh</span></a>
@@ -943,7 +938,7 @@
         <a class="atlas-pin" href="#underroot" style="--x:56%;--y:62%;--seal:#684653" aria-label="Explore the Underroot"><span aria-hidden="true">✦</span><span class="pin-name" aria-hidden="true">Underroot</span></a>
         </div>
         <figcaption>
-          The Great Atlas of Black Wings · Plate I · Early archive edition
+          The Great Atlas of Black Wings · Plate I · Current witness reference
         </figcaption>
         <nav class="atlas-index" aria-label="Choose one of the six known lands">
           <a href="#witness-isle">Witness Isle<small>Chosen belonging</small></a>
@@ -955,10 +950,10 @@
         </nav>
       </figure>
 
-      <p class="atlas-notice"><strong>Archive note:</strong> This earlier atlas plate preserves the original artwork. Its fifteen-book inscription predates the planned twenty-volume saga, and its wing-pair labels are reversed: Scarlet is the crow and Blue is the raven. Current canon takes precedence. For the animals’ current likenesses, see <a href="characters.html#animal-witnesses">the current animal guide</a>.</p>
+      <p class="atlas-notice">The original cartography remains intact. The current named witness plate now accompanies the map. See <a href="characters.html#animal-witnesses">the animal guide</a> for the approved likenesses.</p>
 
       <div class="hero-buttons">
-        <a class="button primary" href="vardrum-public-atlas.jpg" target="_blank" rel="noopener">Open Full-Size Atlas</a>
+        <a class="button primary" href="atlas-full.html" target="_blank" rel="noopener">Open Full-Size Atlas</a>
         <a class="button secondary" href="#region-atlas">Explore the Six Regions</a>
       </div>
       <p class="atlas-notice">Tap the map’s artwork to zoom in, or select a gold-edged seal to read about its location. The six region links work on every screen.</p>
